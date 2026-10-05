@@ -1,66 +1,75 @@
+<div align="center">
 
-<div id="header" align="center" backgroundColor="black">
-    <img src="https://media.giphy.com/media/Qs1WzoLtl3Cyr2vNvv/giphy.gif" width="200"/>
-  
-  ﻿<h1 align="center"> Soy Agustina Monzón 😃</h1>
+# Agustina Monzón
+### Full Stack Developer
 
-  <h3 align="center"> UNA APASIONADA FULL STACK DEVELOPER 🎓🌎</h3>
+*Apasionada por crear soluciones web eficientes, escalables y orientadas a la experiencia de usuario.*
 
-</div> 
-<h3> 👩‍💻 Sobre mí : </h3>
+---
 
-- 🔭  E-Commerce [ Mc Burger ](https://test-deploy-topaz-nine.vercel.app/) 🍔
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustinamonzon/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agusdlmonzon@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=543412619061)
 
-- 💬 Pregúntame sobre **reactJS, redux, expressJS, nodeJS**
-
-- 🌱 Actualmente estoy aprendiendo **| PHP |**
-
-- 📚  Amo leer.
-
-- 📫 Como contactarme **agusdlmonzon@gmail.com**
-
-- 📄 Conoce mis experiencias [ https://www.linkedin.com/in/agustinamonzon/ ](https://www.linkedin.com/in/agustinamonzon/)
-<br/>
-<div  align="left">
-  <h3>🛠 Habilidades:</h3> 
-  <div>
-   </br>
-<p align="izquierda">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" alt="react" width="40" height=" 40"/>
-</a>
-<a href="https://redux.js.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-</a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-<img src="https://seeklogo.com/images/N/nodejs-logo-FBE122E377-seeklogo.com.png" alt="nodejs" width="40" height="40"/>
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-</a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-</a>
-</p> 
-  </div>
 </div>
 
 <br/>
 
-<h3>📫 Contáctame: </h3>
+## 🚀 Proyecto Destacado
 
-<p>
-<a href="https://www.linkedin.com/in/agustinamonzon/" target="_blank"><img align="center" src="https://user-images.githubusercontent.com/76783198/182481396-19c89e94-f3ba-4e33-9df4-f5b7a094cf8f.svg" height="5%" width="5%" /></a>
-  <a href="mailto:agusdlmonzon@gmail.com" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt ="lemorles" altura="5%" ancho="5%" /></a>
-  <a href="https://api.whatsapp.com/send?phone=543412619061" target="blank"><img align="center" src="https://raw.githubusercontent.com/get-icon /geticon/fc0f660daee147afb4a56c64e12bde6486b73e39/icons/whatsapp.svg" alt="lemorles" height="5%" width="5%" /></a>
-  </p>
+<div align="center">
+
+### 🛒 [Tienda Pueblo](https://tiendapueblo.com.ar)
+**E-Commerce Mayorista & PWA Instalable**
+
+[![Sitio en Vivo](https://img.shields.io/badge/Sitio_en_Vivo-tiendapueblo.com.ar-1a5d37?style=for-the-badge&logo=vercel&logoColor=white)](https://tiendapueblo.com.ar)
+[![Ver Código](https://img.shields.io/badge/Código_en-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AgustinaMonzon/mayoristapueblo)
+
+</div>
+
+<br/>
+
+- **Descripción:** Plataforma e-commerce mayorista con catálogo dinámico (~180 productos en 17 categorías), arquitectura PWA para funcionamiento offline y checkout integrado directamente con la API de WhatsApp Business.
+- **Características Clave:** 
+  - 📱 **Progressive Web App (PWA):** Service Workers con estrategia *network-first* e instalable en iOS/Android.
+  - ⚡ **Performance & SEO:** Carga optimizada, datos estructurados Schema.org, Open Graph y recursos WebP.
+  - 🛒 **UX & Funcionalidades:** Búsqueda en tiempo real, filtros dinámicos, favoritos y carrito persistente (`localStorage`).
+- **Stack:** `JavaScript (Vanilla)` • `HTML5` • `Tailwind CSS` • `Service Worker API` • `Vercel`
+
+---
+
+<br/>
+
+## 👩‍💻 Sobre mí
+
+- 💼 **Experiencia:** Desarrollo de aplicaciones web, integración de APIs y soluciones responsive adaptadas a negocios reales.
+- 💬 **Tech Stack principal:** JavaScript, React.js, Redux, Node.js, Express.js y PostgreSQL.
+- 📚 Apasionada por la resolución de problemas, optimización de código y lectura.
+
+<br/>
+
+## 🛠 Tech Stack
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
 </p>
+
+---
+
+<div align="center">
+  <sub>Diseñado con dedicatoria por Agustina Monzón</sub>
+</div>
