@@ -71,5 +71,5 @@
 ---
 
 <div align="center">
-  <sub>Diseñado con dedicatoria por Agustina Monzón</sub>
+  <sub>Diseñado por Agustina Monzón</sub>
 </div>
