@@ -63,7 +63,7 @@ Git · GitHub · Vercel · REST APIs
 | [Trivia Brigadier Estanislao López](https://github.com/AgustinaMonzon/Trivia-Brigadier-Estanislao-Lopez-para-muestra) | Trivia histórica interactiva desarrollada para una muestra escolar. |
 | [Na-Nina Studio](https://github.com/AgustinaMonzon/nanina-studio) | Sitio web para un estudio de peluquería y belleza, con coordinación de turnos por WhatsApp. |
 | [RR Consultora](https://github.com/AgustinaMonzon/rrconsultora) | Sitio institucional desarrollado con React para una consultora de Recursos Humanos. |
-| [PediFood](https://github.com/AgustinaMonzon/PI-FOOD-main) | Aplicación de recetas con búsqueda, filtros y creación de recetas. React, Redux, Node.js, Express y PostgreSQL. |
+| [PIFood](https://github.com/AgustinaMonzon/PI-FOOD-main) | Aplicación de recetas con búsqueda, filtros y creación de recetas. React, Redux, Node.js, Express y PostgreSQL. |
 
 ---
 
