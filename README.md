@@ -1,75 +1,76 @@
-<div align="center">
-
 # Agustina Monzón
-### Full Stack Developer
 
-*Apasionada por crear soluciones web eficientes, escalables y orientadas a la experiencia de usuario.*
+### Docente de Educación Primaria | Desarrolladora Full Stack | Tecnologías PERN
 
----
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustinamonzon/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agusdlmonzon@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=543412619061)
-
-</div>
-
-<br/>
-
-## 🚀 Proyecto Destacado
-
-<div align="center">
-
-### 🛒 [Tienda Pueblo](https://tiendapueblo.com.ar)
-**E-Commerce Mayorista & PWA Instalable**
-
-[![Sitio en Vivo](https://img.shields.io/badge/Sitio_en_Vivo-tiendapueblo.com.ar-1a5d37?style=for-the-badge&logo=vercel&logoColor=white)](https://tiendapueblo.com.ar)
-[![Ver Código](https://img.shields.io/badge/Código_en-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AgustinaMonzon/mayoristapueblo)
-
-</div>
-
-<br/>
-
-- **Descripción:** Plataforma e-commerce mayorista con catálogo dinámico (~180 productos en 17 categorías), arquitectura PWA para funcionamiento offline y checkout integrado directamente con la API de WhatsApp Business.
-- **Características Clave:** 
-  - 📱 **Progressive Web App (PWA):** Service Workers con estrategia *network-first* e instalable en iOS/Android.
-  - ⚡ **Performance & SEO:** Carga optimizada, datos estructurados Schema.org, Open Graph y recursos WebP.
-  - 🛒 **UX & Funcionalidades:** Búsqueda en tiempo real, filtros dinámicos, favoritos y carrito persistente (`localStorage`).
-- **Stack:** `JavaScript (Vanilla)` • `HTML5` • `Tailwind CSS` • `Service Worker API` • `Vercel`
+Creo soluciones digitales que conectan tecnología, educación y necesidades reales. Me interesa transformar ideas en herramientas útiles, desarrollar proyectos con propósito y seguir aprendiendo a través de la práctica.
 
 ---
 
-<br/>
+## 🚀 Proyecto destacado
+
+### [🛒 Tienda Pueblo](https://tiendapueblo.com.ar/)
+
+**E-commerce mayorista · Progressive Web App (PWA)**
+
+[🌐 Sitio web](https://tiendapueblo.com.ar/) · [💻 Código fuente](https://github.com/AgustinaMonzon/mayoristapueblo)
+
+Plataforma de comercio electrónico mayorista con catálogo dinámico de aproximadamente 180 productos organizados en 17 categorías.
+
+**Funcionalidades principales**
+- 📱 PWA instalable y funcionamiento offline mediante Service Workers.
+- 🛍️ Catálogo dinámico, búsqueda y filtros por categorías.
+- ❤️ Favoritos y carrito persistente con `localStorage`.
+- 💬 Gestión de pedidos mediante WhatsApp.
+- ⚡ Optimización de recursos, SEO y datos estructurados.
+
+**Tecnologías:** JavaScript · HTML5 · Tailwind CSS · Service Worker API · Vercel.
+
+---
 
 ## 👩‍💻 Sobre mí
 
-- 💼 **Experiencia:** Desarrollo de aplicaciones web, integración de APIs y soluciones responsive adaptadas a negocios reales.
-- 💬 **Tech Stack principal:** JavaScript, React.js, Redux, Node.js, Express.js y PostgreSQL.
-- 📚 Apasionada por la resolución de problemas, optimización de código y lectura.
+Soy Profesora de Educación Primaria y desarrolladora Full Stack. Mi recorrido combina la experiencia educativa con el desarrollo de aplicaciones y sitios web para proyectos reales.
 
-<br/>
+A lo largo de mi trayectoria trabajé con tecnologías del ecosistema JavaScript, desarrollando interfaces, integrando APIs y construyendo soluciones con React, Redux, Node.js, Express y PostgreSQL.
 
-## 🛠 Tech Stack
+Actualmente continúo trabajando en educación mientras desarrollo proyectos propios, aplicaciones educativas y soluciones digitales para pequeños negocios.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/>
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-</p>
+Mi próximo objetivo académico es comenzar Ingeniería en Sistemas de Información en la UTN Rosario, para profundizar mis conocimientos y ampliar mi formación tecnológica.
 
 ---
 
-<div align="center">
-  <sub>Diseñado por Agustina Monzón</sub>
-</div>
+## 💻 Tecnologías
+
+**Frontend**
+
+JavaScript · React · Redux · HTML5 · CSS3 · Tailwind CSS
+
+**Backend**
+
+Node.js · Express.js · PostgreSQL · Sequelize
+
+**Herramientas**
+
+Git · GitHub · Vercel · REST APIs
+
+---
+
+## 📂 Proyectos
+
+| Proyecto | Descripción |
+|---|---|
+| [Desafío de Lengua](https://github.com/AgustinaMonzon/desafiodelengua) | Aplicación educativa interactiva para practicar contenidos de Lengua de 6.º grado. |
+| [Trivia Brigadier Estanislao López](https://github.com/AgustinaMonzon/Trivia-Brigadier-Estanislao-Lopez-para-muestra) | Trivia histórica interactiva desarrollada para una muestra escolar. |
+| [Na-Nina Studio](https://github.com/AgustinaMonzon/nanina-studio) | Sitio web para un estudio de peluquería y belleza, con coordinación de turnos por WhatsApp. |
+| [RR Consultora](https://github.com/AgustinaMonzon/rrconsultora) | Sitio institucional desarrollado con React para una consultora de Recursos Humanos. |
+| [PediFood](https://github.com/AgustinaMonzon/PI-FOOD-main) | Aplicación de recetas con búsqueda, filtros y creación de recetas. React, Redux, Node.js, Express y PostgreSQL. |
+
+---
+
+## 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/agustinamonzon/) · [GitHub](https://github.com/AgustinaMonzon) · [Email](mailto:agusdlmonzon@gmail.com)
+
+---
+
+*Aprender, construir y compartir: tecnología con propósito.*
