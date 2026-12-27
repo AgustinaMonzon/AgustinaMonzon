@@ -1,22 +1,25 @@
 # Agustina Monzón
 
-### Docente de Educación Primaria | Desarrolladora Full Stack | Tecnologías PERN
+### Docente de Educación Primaria | Desarrolladora Full Stack
 
-Creo soluciones digitales que conectan tecnología, educación y necesidades reales. Me interesa transformar ideas en herramientas útiles, desarrollar proyectos con propósito y seguir aprendiendo a través de la práctica.
+Educación, tecnología y aprendizaje constante.
+
+Mi recorrido reúne dos espacios que me permitieron aprender, crear y desarrollar distintas formas de resolver problemas: la educación y la tecnología. Me interesa transformar ideas en herramientas útiles, explorar nuevas posibilidades y seguir aprendiendo a través de la práctica.
 
 ---
 
-## 🚀 Proyecto destacado
+## 🛒 Proyecto destacado
 
-### [🛒 Tienda Pueblo](https://tiendapueblo.com.ar/)
+### [Tienda Pueblo](https://tiendapueblo.com.ar/)
 
-**E-commerce mayorista · Progressive Web App (PWA)**
+**Comercio electrónico mayorista · Progressive Web App (PWA)**
 
 [🌐 Sitio web](https://tiendapueblo.com.ar/) · [💻 Código fuente](https://github.com/AgustinaMonzon/mayoristapueblo)
 
-Plataforma de comercio electrónico mayorista con catálogo dinámico de aproximadamente 180 productos organizados en 17 categorías.
+Plataforma de comercio electrónico, con catálogo dinámico organizado por categorías y herramientas para facilitar la consulta y gestión de pedidos.
 
 **Funcionalidades principales**
+
 - 📱 PWA instalable y funcionamiento offline mediante Service Workers.
 - 🛍️ Catálogo dinámico, búsqueda y filtros por categorías.
 - ❤️ Favoritos y carrito persistente con `localStorage`.
@@ -29,13 +32,13 @@ Plataforma de comercio electrónico mayorista con catálogo dinámico de aproxim
 
 ## 👩‍💻 Sobre mí
 
-Soy Profesora de Educación Primaria y desarrolladora Full Stack. Mi recorrido combina la experiencia educativa con el desarrollo de aplicaciones y sitios web para proyectos reales.
+Soy Profesora de Educación Primaria y desarrolladora Full Stack. Mi trayectoria combina la experiencia en educación con un recorrido de formación y desarrollo tecnológico.
 
-A lo largo de mi trayectoria trabajé con tecnologías del ecosistema JavaScript, desarrollando interfaces, integrando APIs y construyendo soluciones con React, Redux, Node.js, Express y PostgreSQL.
+A lo largo de ese camino trabajé con tecnologías del ecosistema JavaScript, desarrollando interfaces, integrando APIs y construyendo aplicaciones y sitios web con React, Redux, Node.js, Express y PostgreSQL.
 
-Actualmente continúo trabajando en educación mientras desarrollo proyectos propios, aplicaciones educativas y soluciones digitales para pequeños negocios.
+Actualmente continúo trabajando en educación. También mantengo mi interés por la tecnología a través de proyectos propios, aplicaciones educativas y soluciones digitales para pequeños negocios.
 
-Mi próximo objetivo académico es comenzar Ingeniería en Sistemas de Información en la UTN Rosario, para profundizar mis conocimientos y ampliar mi formación tecnológica.
+Me gusta aprender, explorar nuevas ideas y encontrar formas de convertirlas en proyectos concretos. Creo en el aprendizaje constante y en la posibilidad de seguir construyendo nuevos caminos.
 
 ---
 
@@ -51,7 +54,7 @@ Node.js · Express.js · PostgreSQL · Sequelize
 
 **Herramientas**
 
-Git · GitHub · Vercel · REST APIs
+Git · GitHub · Vercel · APIs REST
 
 ---
 
@@ -63,13 +66,13 @@ Git · GitHub · Vercel · REST APIs
 | [Trivia Brigadier Estanislao López](https://github.com/AgustinaMonzon/Trivia-Brigadier-Estanislao-Lopez-para-muestra) | Trivia histórica interactiva desarrollada para una muestra escolar. |
 | [Na-Nina Studio](https://github.com/AgustinaMonzon/nanina-studio) | Sitio web para un estudio de peluquería y belleza, con coordinación de turnos por WhatsApp. |
 | [RR Consultora](https://github.com/AgustinaMonzon/rrconsultora) | Sitio institucional desarrollado con React para una consultora de Recursos Humanos. |
-| [PIFood](https://github.com/AgustinaMonzon/PI-FOOD-main) | Aplicación de recetas con búsqueda, filtros y creación de recetas. React, Redux, Node.js, Express y PostgreSQL. |
+| [PI-FOOD](https://github.com/AgustinaMonzon/PI-FOOD-main) | Proyecto individual de formación en Henry: aplicación de recetas con búsqueda, filtros y creación de recetas. React, Redux, Node.js, Express y PostgreSQL. |
 
 ---
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/agustinamonzon/) · [GitHub](https://github.com/AgustinaMonzon) · [Email](mailto:agusdlmonzon@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/agustinamonzon/) · [GitHub](https://github.com/AgustinaMonzon) · [Correo electrónico](mailto:agusdlmonzon@gmail.com)
 
 ---
 
