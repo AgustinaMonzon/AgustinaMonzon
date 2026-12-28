@@ -15,7 +15,7 @@ Mi recorrido reúne dos espacios que me permitieron aprender, crear y desarrolla
 **Comercio electrónico mayorista · Progressive Web App (PWA)**
 
 [🌐 Sitio web](https://tiendapueblo.com.ar/) · [💻 Código fuente](https://github.com/AgustinaMonzon/mayoristapueblo)
-
+[Portfolio](https://portfolio-agustinamonzon.vercel.app/)
 Plataforma de comercio electrónico, con catálogo dinámico organizado por categorías y herramientas para facilitar la consulta y gestión de pedidos.
 
 **Funcionalidades principales**
