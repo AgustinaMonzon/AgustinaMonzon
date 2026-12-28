@@ -72,7 +72,7 @@ Git · GitHub · Vercel · APIs REST
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/agustinamonzon/) · [GitHub](https://github.com/AgustinaMonzon) · [Correo electrónico](mailto:agusdlmonzon@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/agustinamonzon/) · [GitHub](https://github.com/AgustinaMonzon) · [Correo electrónico](mailto:agusdlmonzon@gmail.com) [Portfolio](https://portfolio-agustinamonzon.vercel.app/)
 
 ---
 
